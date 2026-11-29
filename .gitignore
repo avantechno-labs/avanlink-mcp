@@ -1,0 +1,35 @@
+node_modules/
+*.log
+*.avanlink-bak
+.avanlink
+.DS_Store
+
+# Temp / scratch files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+temp/
+.tmp/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Env
+.env
+.env.*
+
+# Internal notes (keep local, never publish)
+docs/handover-*.md
