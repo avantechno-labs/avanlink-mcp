@@ -4,6 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.avantechno--labs%2Favanlink--mcp-7c3aed)](https://registry.modelcontextprotocol.io/v0/servers?search=avanlink)
 
+## Bookmark anything. Ask Claude about it later.
+
+A shared memory for you and your AI agents. Bookmark something on your phone, then recall it through any connected agent.
+
 **AvanLink MCP connects your AI assistants and coding agents to one shared memory**: project rules and decisions, todos, notes, bookmarks and images that last across sessions and across tools. Save something in Claude, find it in Cursor. Tell Claude Code a convention on Monday, and Thursday's session already knows it.
 
 This repository is the free, open-source (MIT) **one-command installer** for the [AvanLink](https://www.link.avanlabs.com) MCP server.
