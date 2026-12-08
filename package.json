@@ -1,6 +1,6 @@
 {
   "name": "avanlink-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mcpName": "io.github.avantechno-labs/avanlink-mcp",
   "description": "One-command installer + stdio bridge for the AvanLink MCP server across all major AI coding agents.",
   "license": "MIT",
