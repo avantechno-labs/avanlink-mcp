@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.avantechno-labs/avanlink-mcp",
+  "title": "AvanLink",
+  "description": "AI memory for your agents: project memory, todos, notes and bookmarks across sessions.",
+  "websiteUrl": "https://www.link.avanlabs.com/mcp",
+  "repository": {
+    "url": "https://github.com/avantechno-labs/avanlink-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "avanlink-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "AVANLINK_API_KEY",
+          "description": "Your AvanLink API key (dashboard → MCP tab)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.link.avanlabs.com/api/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Your AvanLink API key (dashboard → MCP tab)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -89,9 +89,9 @@ You do not run `serve` yourself; the client spawns it.
 | `AVANLINK_API_KEY` | API key, used by both `install` and `serve`. |
 | `AVANLINK_BASE_URL` | Override the AvanLink origin (local dev / self-host). |
 
-## Publishing
+## Development
 
-Not yet published to npm. To test locally:
+Published on npm as [`avanlink-mcp`](https://www.npmjs.com/package/avanlink-mcp). To test a local checkout:
 
 ```bash
 node src/index.js install --local --clients cursor
