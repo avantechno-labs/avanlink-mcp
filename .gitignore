@@ -24,6 +24,11 @@ coverage/
 *.local
 *.local.*
 
+# MCP Registry publisher tool + its login tokens
+mcp-publisher
+mcp-publisher.exe
+.mcpregistry_*
+
 # AI agent local state
 .claude/
 CLAUDE.local.md
