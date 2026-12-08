@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "One-command installer + stdio bridge for the AvanLink MCP server across all major AI coding agents.",
   "license": "MIT",
+  "author": "AvanLabs (https://www.link.avanlabs.com)",
+  "homepage": "https://github.com/avantechno-labs/avanlink-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avantechno-labs/avanlink-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/avantechno-labs/avanlink-mcp/issues"
+  },
   "type": "module",
   "bin": {
     "avanlink-mcp": "src/index.js"
@@ -18,8 +27,16 @@
     "mcp",
     "model-context-protocol",
     "avanlink",
+    "mcp-server",
     "memory",
-    "bookmarks"
+    "ai-memory",
+    "bookmarks",
+    "claude",
+    "claude-code",
+    "cursor",
+    "codex",
+    "ai-agents",
+    "cli"
   ],
   "scripts": {
     "install-local": "node src/index.js install --local"
