@@ -15,6 +15,18 @@ tmp/
 temp/
 .tmp/
 .cache/
+scratch/
+*.orig
+*.rej
+*.tgz
+coverage/
+.npmrc
+*.local
+*.local.*
+
+# AI agent local state
+.claude/
+CLAUDE.local.md
 
 # Logs
 npm-debug.log*
@@ -33,3 +45,5 @@ Desktop.ini
 
 # Internal notes (keep local, never publish)
 docs/handover-*.md
+docs/internal/
+notes/
