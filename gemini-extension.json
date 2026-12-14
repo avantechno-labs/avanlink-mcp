@@ -1,0 +1,23 @@
+{
+  "name": "avanlink",
+  "version": "0.1.3",
+  "description": "AI memory for your agents: project memory, todos, notes and bookmarks across sessions.",
+  "mcpServers": {
+    "avanlink": {
+      "command": "npx",
+      "args": ["-y", "avanlink-mcp", "serve"],
+      "env": {
+        "AVANLINK_API_KEY": "${AVANLINK_API_KEY}"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "AvanLink API key",
+      "description": "Create one at https://www.link.avanlabs.com/dashboard/mcp",
+      "envVar": "AVANLINK_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

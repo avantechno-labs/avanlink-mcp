@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "avanlink": {
+      "serverUrl": "https://www.link.avanlabs.com/api/mcp",
+      "headers": {
+        "x-api-key": "${AVANLINK_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "AVANLINK_API_KEY",
+          "title": "AvanLink API key",
+          "description": "Your personal AvanLink MCP API key (starts with ak_).",
+          "link": "https://www.link.avanlabs.com/dashboard/mcp"
+        }
+      ]
+    }
+  }
+}

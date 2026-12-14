@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "avanlink",
+  "displayName": "AvanLink",
+  "version": "0.1.3",
+  "description": "Persistent AI memory for your agents: project memory, todos, notes and bookmarks that carry across sessions, agents and devices.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Load the project memory for this project",
+    "What's on my todo list?",
+    "What did I save about pricing pages?"
+  ],
+  "author": {
+    "name": "Avan Labs",
+    "url": "https://www.link.avanlabs.com"
+  },
+  "homepage": "https://www.link.avanlabs.com/mcp",
+  "repository": "https://github.com/avantechno-labs/avanlink-mcp",
+  "license": "MIT",
+  "keywords": ["memory", "project-memory", "bookmarks", "notes", "todos", "mcp"]
+}

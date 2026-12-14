@@ -3,6 +3,8 @@
 [![npm](https://img.shields.io/npm/v/avanlink-mcp)](https://www.npmjs.com/package/avanlink-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.avantechno--labs%2Favanlink--mcp-7c3aed)](https://registry.modelcontextprotocol.io/v0/servers?search=avanlink)
+[![Claude connector directory](https://img.shields.io/badge/Claude-connector%20directory-d97757)](https://claude.ai/directory/avanlink)
+[![AvanLink MCP connector on Glama](https://glama.ai/mcp/connectors/io.github.avantechno-labs/avanlink-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.avantechno-labs/avanlink-mcp)
 
 ## Bookmark anything. Ask Claude about it later.
 
@@ -25,6 +27,7 @@ It asks for your AvanLink API key, finds the AI tools on your machine, and adds 
 - [What your AI can do with AvanLink](#what-your-ai-can-do-with-avanlink)
 - [Example prompts](#example-prompts)
 - [Tools](#tools)
+- [Try it on Glama](#try-it-on-glama)
 - [Supported clients](#supported-clients)
 - [Quick start](#quick-start)
 - [Auto-load project memory in Claude Code](#auto-load-project-memory-in-claude-code)
@@ -80,6 +83,16 @@ The AvanLink MCP server exposes 14 tools:
 | `get_image` | Retrieve a previously saved image |
 | `get_status` | Account status: Mudra balance, request counts, keys, project count |
 
+## Try it on Glama
+
+AvanLink is listed on Glama as a verified MCP connector: **[glama.ai/mcp/connectors/io.github.avantechno-labs/avanlink-mcp](https://glama.ai/mcp/connectors/io.github.avantechno-labs/avanlink-mcp)**
+
+On the listing you can:
+
+- browse the server's tools and check its quality score
+- test the server online in your browser with [MCP Inspector](https://glama.ai/mcp/inspector)
+- connect it to your client from Glama
+
 ## Supported clients
 
 | Client | Config written by the installer |
@@ -99,6 +112,8 @@ The AvanLink MCP server exposes 14 tools:
 Configs are **merged, never overwritten**: existing servers and unrelated settings are kept, and any file that already existed is copied to `<file>.avanlink-bak` before the first change. Re-running updates the `avanlink` entry in place rather than duplicating it.
 
 ## Quick start
+
+> **Using Claude.ai or Claude Desktop?** Add AvanLink from [Claude's connector directory](https://claude.ai/directory/avanlink): just sign in, no API key or install needed.
 
 1. Create a free account at [www.link.avanlabs.com](https://www.link.avanlabs.com) and generate an API key in **Dashboard → MCP**.
 2. Run the installer:
@@ -121,6 +136,10 @@ npx avanlink-mcp list                             # supported client ids
 | `--local` | Point configs at this checkout instead of `npx avanlink-mcp`. For testing a local copy. |
 
 Re-running `install` is safe. To force the newest published version after an update, run `npx avanlink-mcp@latest install`.
+
+**Gemini CLI extension:** `gemini extensions install https://github.com/avantechno-labs/avanlink-mcp` installs AvanLink as an extension. It asks for your API key and stores it in the system keychain.
+
+**Antigravity plugin:** `agy plugin install https://github.com/avantechno-labs/avanlink-mcp` installs AvanLink as an Antigravity plugin (MCP server plus an AvanLink skill). Set your API key when you enable it.
 
 ## Auto-load project memory in Claude Code
 
