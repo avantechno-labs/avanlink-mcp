@@ -4,16 +4,23 @@
   "title": "AvanLink",
   "description": "AI memory for your agents: project memory, todos, notes and bookmarks across sessions.",
   "websiteUrl": "https://www.link.avanlabs.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.link.avanlabs.com/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/avantechno-labs/avanlink-mcp",
     "source": "github"
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "avanlink-mcp",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
