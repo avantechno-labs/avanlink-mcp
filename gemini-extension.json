@@ -1,6 +1,6 @@
 {
   "name": "avanlink",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "AI memory for your agents: project memory, todos, notes and bookmarks across sessions.",
   "mcpServers": {
     "avanlink": {

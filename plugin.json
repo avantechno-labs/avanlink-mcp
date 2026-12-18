@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "avanlink",
   "displayName": "AvanLink",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Persistent AI memory for your agents: project memory, todos, notes and bookmarks that carry across sessions, agents and devices.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

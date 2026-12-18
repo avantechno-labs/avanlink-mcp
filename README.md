@@ -141,6 +141,8 @@ Re-running `install` is safe. To force the newest published version after an upd
 
 **Antigravity plugin:** `agy plugin install https://github.com/avantechno-labs/avanlink-mcp` installs AvanLink as an Antigravity plugin (MCP server plus an AvanLink skill). Set your API key when you enable it.
 
+**AvanLink skill:** `npx skills add avantechno-labs/avanlink-mcp` adds the AvanLink skill to Claude Code, Codex, Cursor and other agents that read `SKILL.md`. The skill tells the agent when to load and save project memory, which tool to use, and what never to do. It needs the AvanLink MCP server installed (above). The same file ships in the npm package at `skills/avanlink/SKILL.md`.
+
 ## Auto-load project memory in Claude Code
 
 `install --hooks` merges a `SessionStart` hook into `~/.claude/settings.json` (existing hooks preserved, `.avanlink-bak` backup taken once). At the start of every Claude Code session, the hook runs:
